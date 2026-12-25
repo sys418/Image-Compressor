@@ -5,9 +5,9 @@ Compress many images at once. Small files, no ads.
 The APK is only around 100 KB. Pure Java, zero dependencies, fully offline.
 
 <p>
-  <img src="screenshots/01-gallery.png" width="240" alt="Gallery">
-  <img src="screenshots/02-result.png" width="240" alt="Result">
-  <img src="screenshots/03-compare.png" width="240" alt="Compare">
+  <img src="01-gallery.png" width="240" alt="Gallery">
+  <img src="02-result.png" width="240" alt="Result">
+  <img src="03-compare.png" width="240" alt="Compare">
 </p>
 
 ## Features
